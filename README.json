@@ -17,11 +17,11 @@
                 "id": 2325298,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-29T05:20:58Z",
+                "last_commit": "2026-11-29T22:26:13Z",
                 "open_issues": 3,
                 "owner": "torvalds",
                 "repo": "linux",
-                "stars": 257097,
+                "stars": 257229,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:06:19.774Z"
@@ -81,7 +81,7 @@
                 "open_issues": 103,
                 "owner": "sindresorhus",
                 "repo": "awesome",
-                "stars": 544592,
+                "stars": 545128,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -104,11 +104,11 @@
                 "id": 26898879,
                 "language": null,
                 "license": "MIT",
-                "last_commit": "2026-11-28T17:38:19Z",
+                "last_commit": "2026-11-29T17:57:30Z",
                 "open_issues": 172,
                 "owner": "awesomedata",
                 "repo": "awesome-public-datasets",
-                "stars": 80548,
+                "stars": 80570,
                 "topics": [
                   "aaron-swartz",
                   "awesome-public-datasets",
@@ -134,7 +134,7 @@
                 "open_issues": 64,
                 "owner": "xingshaocheng",
                 "repo": "architect-awesome",
-                "stars": 60843,
+                "stars": 60839,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:06:19.774Z"
@@ -155,7 +155,7 @@
                 "open_issues": 44,
                 "owner": "wasabeef",
                 "repo": "awesome-android-ui",
-                "stars": 58720,
+                "stars": 58735,
                 "topics": [
                   "android",
                   "awesome",
@@ -180,7 +180,7 @@
                 "open_issues": 67,
                 "owner": "bayandin",
                 "repo": "awesome-awesomeness",
-                "stars": 33813,
+                "stars": 33817,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:06:19.774Z"
@@ -198,10 +198,10 @@
                 "language": null,
                 "license": "MIT",
                 "last_commit": "2026-11-27T07:24:12Z",
-                "open_issues": 1,
+                "open_issues": 2,
                 "owner": "academic",
                 "repo": "awesome-datascience",
-                "stars": 30379,
+                "stars": 30383,
                 "topics": [
                   "analytics",
                   "awesome-list",
@@ -233,7 +233,7 @@
                 "open_issues": 72,
                 "owner": "carpedm20",
                 "repo": "awesome-hacking",
-                "stars": 17599,
+                "stars": 17608,
                 "topics": [
                   "awesome",
                   "hacking"
@@ -257,7 +257,7 @@
                 "open_issues": 10,
                 "owner": "jnv",
                 "repo": "lists",
-                "stars": 11687,
+                "stars": 11689,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -284,7 +284,7 @@
                 "open_issues": 11,
                 "owner": "cjwirth",
                 "repo": "awesome-ios-ui",
-                "stars": 11231,
+                "stars": 11233,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:06:19.774Z"
@@ -302,7 +302,7 @@
                 "language": "PHP",
                 "license": "MIT",
                 "last_commit": "2026-11-25T07:52:42Z",
-                "open_issues": 50,
+                "open_issues": 52,
                 "owner": "paragonie",
                 "repo": "awesome-appsec",
                 "stars": 7161,
@@ -351,10 +351,10 @@
                 "language": "JavaScript",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-11T21:52:21Z",
-                "open_issues": 5,
+                "open_issues": 6,
                 "owner": "hal9ai",
                 "repo": "awesome-dataviz",
-                "stars": 4472,
+                "stars": 4474,
                 "topics": [
                   "awesome-list",
                   "chart",
@@ -491,7 +491,7 @@
                 "open_issues": 647,
                 "owner": "donnemartin",
                 "repo": "system-design-primer",
-                "stars": 379660,
+                "stars": 379788,
                 "topics": [
                   "design",
                   "design-patterns",
@@ -526,7 +526,7 @@
                 "open_issues": 9,
                 "owner": "justjavac",
                 "repo": "free-programming-books-zh_CN",
-                "stars": 119730,
+                "stars": 119738,
                 "topics": [
                   "android",
                   "angular",
@@ -562,7 +562,7 @@
                 "open_issues": 4,
                 "owner": "papers-we-love",
                 "repo": "papers-we-love",
-                "stars": 111954,
+                "stars": 111979,
                 "topics": [
                   "awesome",
                   "computer-science",
@@ -591,7 +591,7 @@
                 "open_issues": 30,
                 "owner": "mtdvio",
                 "repo": "every-programmer-should-know",
-                "stars": 100704,
+                "stars": 100703,
                 "topics": [
                   "cc-by",
                   "collection",
@@ -615,10 +615,10 @@
                 "language": "Python",
                 "license": "NOASSERTION",
                 "last_commit": "2026-11-27T18:41:27Z",
-                "open_issues": 41,
+                "open_issues": 43,
                 "owner": "josephmisiti",
                 "repo": "awesome-machine-learning",
-                "stars": 74935,
+                "stars": 74940,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:06:19.774Z"
@@ -636,10 +636,10 @@
                 "language": null,
                 "license": "WTFPL",
                 "last_commit": "2026-10-30T20:46:41Z",
-                "open_issues": 93,
+                "open_issues": 94,
                 "owner": "ziadoz",
                 "repo": "awesome-php",
-                "stars": 32817,
+                "stars": 32818,
                 "topics": [
                   "awesome",
                   "awesome-lists",
@@ -689,7 +689,7 @@
                 "open_issues": 1,
                 "owner": "dariubs",
                 "repo": "GoBooks",
-                "stars": 19807,
+                "stars": 19811,
                 "topics": [
                   "awesome",
                   "awesome-go",
@@ -845,7 +845,7 @@
                 "open_issues": 3,
                 "owner": "foru17",
                 "repo": "front-end-collect",
-                "stars": 5716,
+                "stars": 5714,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:06:19.774Z"
@@ -996,7 +996,7 @@
                 "open_issues": 18,
                 "owner": "pingcap",
                 "repo": "awesome-database-learning",
-                "stars": 11274,
+                "stars": 11275,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1025,7 +1025,7 @@
                 "open_issues": 10,
                 "owner": "rxin",
                 "repo": "db-readings",
-                "stars": 8178,
+                "stars": 8180,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:06:19.774Z"
@@ -1043,10 +1043,10 @@
                 "language": "Markdown",
                 "license": null,
                 "last_commit": "2026-11-19T05:32:02Z",
-                "open_issues": 647,
+                "open_issues": 649,
                 "owner": "codecrafters-io",
                 "repo": "build-your-own-x",
-                "stars": 566267,
+                "stars": 566469,
                 "topics": [
                   "awesome-list",
                   "free",
@@ -1074,7 +1074,7 @@
                 "open_issues": 27,
                 "owner": "realworld-apps",
                 "repo": "realworld",
-                "stars": 84420,
+                "stars": 84423,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:06:19.774Z"
@@ -1119,7 +1119,7 @@
                 "open_issues": 4,
                 "owner": "Aufree",
                 "repo": "trip-to-iOS",
-                "stars": 7864,
+                "stars": 7863,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:06:19.774Z"
@@ -1140,7 +1140,7 @@
                 "open_issues": 170,
                 "owner": "airbnb",
                 "repo": "javascript",
-                "stars": 148022,
+                "stars": 148024,
                 "topics": [
                   "arrow-functions",
                   "es2015",
@@ -1176,7 +1176,7 @@
                 "open_issues": 170,
                 "owner": "airbnb",
                 "repo": "javascript",
-                "stars": 148022,
+                "stars": 148024,
                 "topics": [
                   "arrow-functions",
                   "es2015",
@@ -1212,7 +1212,7 @@
                 "open_issues": 4,
                 "owner": "reactnativecn",
                 "repo": "react-native-guide",
-                "stars": 17803,
+                "stars": 17806,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:06:19.774Z"
@@ -1233,7 +1233,7 @@
                 "open_issues": 0,
                 "owner": "bolshchikov",
                 "repo": "js-must-watch",
-                "stars": 13658,
+                "stars": 13659,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1261,7 +1261,7 @@
                 "open_issues": 0,
                 "owner": "bolshchikov",
                 "repo": "js-must-watch",
-                "stars": 13658,
+                "stars": 13659,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1289,7 +1289,7 @@
                 "open_issues": 33,
                 "owner": "markyun",
                 "repo": "markyun",
-                "stars": 11210,
+                "stars": 11209,
                 "topics": [
                   "front-end",
                   "front-end-developer",
@@ -1314,7 +1314,7 @@
                 "open_issues": 9,
                 "owner": "jmcunningham",
                 "repo": "AngularJS-Learning",
-                "stars": 10821,
+                "stars": 10820,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:06:19.774Z"
@@ -1335,7 +1335,7 @@
                 "open_issues": 22,
                 "owner": "moklick",
                 "repo": "frontend-stuff",
-                "stars": 8948,
+                "stars": 8947,
                 "topics": [
                   "frontend",
                   "javascript"
@@ -1469,11 +1469,11 @@
                 "id": 32484381,
                 "language": "HTML",
                 "license": null,
-                "last_commit": "2026-11-29T07:03:30Z",
+                "last_commit": "2026-11-29T18:09:42Z",
                 "open_issues": 11,
                 "owner": "ripienaar",
                 "repo": "free-for-dev",
-                "stars": 144349,
+                "stars": 144479,
                 "topics": [
                   "awesome-list",
                   "free-for-developers"
@@ -1497,7 +1497,7 @@
                 "open_issues": 51,
                 "owner": "tiimgreen",
                 "repo": "github-cheat-sheet",
-                "stars": 60666,
+                "stars": 60690,
                 "topics": [
                   "awesome",
                   "awesome-list",
@@ -1520,11 +1520,11 @@
                 "id": 75189212,
                 "language": null,
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T15:50:29Z",
-                "open_issues": 14,
+                "last_commit": "2026-11-29T22:05:08Z",
+                "open_issues": 3,
                 "owner": "jivoi",
                 "repo": "awesome-osint",
-                "stars": 31432,
+                "stars": 31454,
                 "topics": [
                   "awesome-list",
                   "osint",
@@ -1549,7 +1549,7 @@
                 "open_issues": 275,
                 "owner": "kahun",
                 "repo": "awesome-sysadmin",
-                "stars": 24365,
+                "stars": 24362,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:06:19.774Z"
@@ -1566,11 +1566,11 @@
                 "id": 21958186,
                 "language": "Markdown",
                 "license": "MIT",
-                "last_commit": "2026-11-28T02:45:02Z",
-                "open_issues": 2,
+                "last_commit": "2026-11-30T03:09:10Z",
+                "open_issues": 1,
                 "owner": "ellisonleao",
                 "repo": "magictools",
-                "stars": 17897,
+                "stars": 17906,
                 "topics": [
                   "art",
                   "awesome",
@@ -1605,10 +1605,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-03-17T04:55:46Z",
-                "open_issues": 296,
+                "open_issues": 298,
                 "owner": "hzlzh",
                 "repo": "Best-App",
-                "stars": 17586,
+                "stars": 17587,
                 "topics": [
                   "app",
                   "mac",
@@ -1633,7 +1633,7 @@
                 "open_issues": 1,
                 "owner": "greatghoul",
                 "repo": "remote-working",
-                "stars": 11838,
+                "stars": 11836,
                 "topics": [
                   "china",
                   "freelancer",
@@ -1770,11 +1770,11 @@
                 "id": 7569578,
                 "language": "Ruby",
                 "license": "GPL-2.0",
-                "last_commit": "2026-11-29T07:49:34Z",
-                "open_issues": 322,
+                "last_commit": "2026-11-30T08:51:47Z",
+                "open_issues": 343,
                 "owner": "discourse",
                 "repo": "discourse",
-                "stars": 48134,
+                "stars": 48140,
                 "topics": [
                   "discourse",
                   "ember",
@@ -1824,7 +1824,7 @@
                 "open_issues": 5,
                 "owner": "wsdjeg",
                 "repo": "SpaceVim",
-                "stars": 20158,
+                "stars": 20159,
                 "topics": [
                   "neovim",
                   "neovim-plugin",
@@ -1888,11 +1888,11 @@
                 "id": 4869294,
                 "language": "C",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-28T16:03:54Z",
-                "open_issues": 805,
+                "last_commit": "2026-11-30T08:08:32Z",
+                "open_issues": 802,
                 "owner": "radareorg",
                 "repo": "radare2",
-                "stars": 25533,
+                "stars": 25539,
                 "topics": [
                   "binary-analysis",
                   "c",
@@ -1921,10 +1921,10 @@
                 "language": null,
                 "license": null,
                 "last_commit": "2026-03-17T04:55:46Z",
-                "open_issues": 296,
+                "open_issues": 298,
                 "owner": "hzlzh",
                 "repo": "Best-App",
-                "stars": 17586,
+                "stars": 17587,
                 "topics": [
                   "app",
                   "mac",
@@ -1956,7 +1956,7 @@
                 "open_issues": 416,
                 "owner": "robertdavidgraham",
                 "repo": "masscan",
-                "stars": 26193,
+                "stars": 26196,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:06:19.774Z"
@@ -1988,7 +1988,7 @@
             "open_issues": 26,
             "owner": "d3",
             "repo": "d3",
-            "stars": 114043,
+            "stars": 114056,
             "topics": [
               "chart",
               "charts",
@@ -2016,7 +2016,7 @@
             "open_issues": 331,
             "owner": "RaspberryPiFoundation",
             "repo": "blockly",
-            "stars": 13624,
+            "stars": 13626,
             "topics": []
           },
           "first_seen": "2026-08-28T12:06:19.774Z"
@@ -2107,7 +2107,7 @@
             "open_issues": 1,
             "owner": "densitydesign",
             "repo": "raw",
-            "stars": 333,
+            "stars": 332,
             "topics": []
           },
           "first_seen": "2026-08-28T12:06:19.774Z"
@@ -2153,8 +2153,8 @@
                 "id": 9519438,
                 "language": "Scala",
                 "license": "NOASSERTION",
-                "last_commit": "2026-11-24T21:34:35Z",
-                "open_issues": 36,
+                "last_commit": "2026-11-30T07:24:33Z",
+                "open_issues": 35,
                 "owner": "sirthias",
                 "repo": "parboiled2",
                 "stars": 717,
@@ -2216,7 +2216,7 @@
                 "open_issues": 0,
                 "owner": "ipader",
                 "repo": "SwiftGuide",
-                "stars": 15985,
+                "stars": 15984,
                 "topics": [
                   "swift",
                   "swift-programming-language"
@@ -2441,7 +2441,7 @@
                 "open_issues": 19,
                 "owner": "newlinedotco",
                 "repo": "FlappySwift",
-                "stars": 9664,
+                "stars": 9663,
                 "topics": []
               },
               "first_seen": "2026-08-28T12:06:19.774Z"
@@ -2477,7 +2477,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T07:53:20.992Z",
+    "last_updated": "2026-11-30T08:55:06.485Z",
     "original_repository_info": {
       "archived": false,
       "description": "成为专业程序员路上用到的各种优秀资料、神器及框架",
@@ -2489,7 +2489,7 @@
       "open_issues": 14,
       "owner": "stanzhai",
       "repo": "be-a-professional-programmer",
-      "stars": 9927,
+      "stars": 9928,
       "topics": [
         "awesome",
         "programmer",
